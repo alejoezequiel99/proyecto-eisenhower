@@ -1,0 +1,41 @@
+16/11/2026
+
+◘ Primero arregla este error: [plugin:vite:import-analysis] Failed to resolve import "../Eisenhower-Matrix.jpg" from "src/components/Matrix.jsx". Does the file exist?
+C:/Users/Alumnos Puesto 04/Desktop/Programacion/proyecto-eisenhower/src/components/Matrix.jsx:1:22
+1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+2  |  import matrixImg from "../Eisenhower-Matrix.jpg";
+   |                         ^
+3  |  export default function Matrix({ tasks, setTasks }) {
+4  |    return /* @__PURE__ */ jsxDEV(
+    at TransformPluginContext._formatError (file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+    at TransformPluginContext.error (file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+    at normalizeUrl (file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+    at async Promise.all (index 1)
+    at async TransformPluginContext.transform (file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+    at async PluginContainer.transform (file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+    at async loadAndTransform (file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+    at async viteTransformMiddleware (file:///C:/Users/Alumnos%20Puesto%2004/Desktop/Programacion/proyecto-eisenhower/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24
+Click outside, press Esc key, or fix the code to dismiss.
+You can also disable this overlay by setting server.hmr.overlay to false in vite.config.js.
+◘ Mobile firts para poder utilzarlo desde mi celular.
+◘ El modelo tiene que ser como la foto, apretas cada imagen y entras a cada seccion.
+◘ Modo oscuro.
+◘ Los colores que sean como en la foto, la paleta de colores que sea igual.
+◘ Usar hojas de cálculo con validación de datos en Excel en cada sector que apretes ya sea hacer, programar, delegar y eliminar.
+Limitar la cantidad, maximo 15 por cuadrante, se renuevan segun el mes que sea.
+◘ Que cada seccion tenga los contextos separados: ya sea vida laboral, estudiantil, personal, oceo.
+◘ La imagen como layaut, que sea la parte principal de la pagina, y cada vez que abris cada sector que se expanda asi podes escribir tus tareas.
+◘ Estructura de cuadrícula. Pídele que cree un diseño de CSS Grid de 2x2 responsivo donde las líneas divisorias tengan flechas en las puntas y etiquetas fijas en los bordes superior, inferior, izquierdo y derecho.
+◘ Tarjetas estilo "flat design". Indícale que las tareas tengan bordes redondeados suaves, sin sombras pesadas, y con pequeños iconos vectoriales que imiten el estilo de trazo fino de los personajes.
+◘ Funcionalidad por cuadrante. Solicita que cada cuadro tenga una acción rápida distinta: un botón de "Completar ya" en el superior izquierdo, un selector de fecha en el superior derecho, un menú para asignar usuario en el inferior izquierdo y un botón de "Descartar" en el inferior derecho.
+◘ Botón de respaldo (Exportar/Importar JSON). Como los datos viven en tu navegador, agrega un botón discreto para descargar tus tareas en un archivo .json y otro para subirlo. Esto te permitirá mover tu matriz entre distintos dispositivos o computadoras.
+◘ Aplicación Web Progresiva (PWA). Solicita que incluya un archivo manifest.json básico para que puedas "instalar" la página desde tu navegador como si fuera una app nativa en tu escritorio o celular.
+◘ Cuadrante 3 (Delegar -> Automatizar o Posponer). Como es para uso personal y probablemente no delegues tareas a un equipo, cambia la lógica de las dos personas entregando una caja por un ícono de "Hacer en bloque" o "Posponer para el fin de semana" (por ejemplo, pagar cuentas o hacer trámites).
+◘ Modo enfoque (Cuadrante 1). Agrega un botón que oculte temporalmente los otros tres cuadros y deje en pantalla completa solo la lista con el reloj (el cuadrante superior izquierdo) para concentrarte en lo urgente sin distracciones.
+◘ Vista de calendario integrada. En el cuadrante superior derecho (inspirado en la mujer señalando el calendario), permite que al agregar una tarea se le asigne un día de la semana y se ordene cronológicamente.
+◘ Bóveda de descanso (Cuadrante 4). En lugar de borrar inmediatamente las tareas del cuadrante inferior derecho, puedes hacer que al marcarlas se envíen a una lista oculta de "Ideas para tiempo libre" (como películas o juegos) inspirada en el personaje del sofá.
+
+
+
